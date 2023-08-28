@@ -56,19 +56,19 @@
 
 #### 2.1.1 [0.1]
 
-**使用智能电子设备**
+**使用智能电子设备**  [[[反馈](https://github.com/ECNU/OpenDL/issues/5)](https://github.com/ECNU/OpenDL/issues/5)]
 
 操作智能手机、平板电脑、智能家电等智能化设备。
 
 #### 2.1.2 [0.2]
 
-**使用通用计算机设备**
+**使用通用计算机设备 ** [[[反馈](https://github.com/ECNU/OpenDL/issues/6)](https://github.com/ECNU/OpenDL/issues/6)]
 
 操作通用的个人电脑。
 
 #### 2.1.3 [0.3]
 
-**使用常用应用软件**
+**使用常用应用软件**  [[[反馈](https://github.com/ECNU/OpenDL/issues/7)](https://github.com/ECNU/OpenDL/issues/7)]
 
 操作常用的应用软件，包括办公软件、图形图像工具、通信协同工具等。
 
@@ -76,19 +76,19 @@
 
 #### 2.2.1 [1.1] 
 
-**浏览、搜索和筛选信息与数据**
+**浏览、搜索和筛选信息与数据**  [[[反馈](https://github.com/ECNU/OpenDL/issues/8)](https://github.com/ECNU/OpenDL/issues/8)]
 
 在数字环境中浏览各种信息与数据，根据自身需求搜索有用的信息与数据，在多种格式及媒介的信息与数据中导航。
 
 #### 2.2.2 [1.2]
 
-**分析、比较和评价信息与数据**
+**分析、比较和评价信息与数据 ** [[[反馈](https://github.com/ECNU/OpenDL/issues/9)](https://github.com/ECNU/OpenDL/issues/9)]
 
 分析、比较和批判性地评价信息与数据的可信度，对信息和数据进行综合性的分析以得出相对可信的结论。
 
 #### 2.2.3 [1.3]
 
-**管理信息与数据**
+**管理信息与数据 ** [[[反馈](https://github.com/ECNU/OpenDL/issues/10)](https://github.com/ECNU/OpenDL/issues/10)]
 
 在数字环境中组织、存储和使用信息与数据，必要时对它们做结构化组织、清洗和加工。
 
@@ -96,37 +96,37 @@
 
 #### 2.3.1 [2.1]
 
-**管理数字身份**
+**管理数字身份**  [[[反馈](https://github.com/ECNU/OpenDL/issues/11)](https://github.com/ECNU/OpenDL/issues/11)]
 
 创建和管理自己的一个或多个数字身份，能够保护自己的数字声誉，能够处理自己的数字身份产生的数据。
 
 #### 2.3.2 [2.2]
 
-**使用数字技术互动**
+**使用数字技术互动 ** [[[反馈](https://github.com/ECNU/OpenDL/issues/12)](https://github.com/ECNU/OpenDL/issues/12)]
 
 使用数据技术进行沟通与互动。
 
 #### 2.3.3 [2.3]
 
-**使用数字技术分享**
+**使用数字技术分享**  [[[反馈](https://github.com/ECNU/OpenDL/issues/13)](https://github.com/ECNU/OpenDL/issues/13)]
 
 使用数字技术与他人分享信息、数据与数字内容，了解引用和注明出处的方式方法。
 
 #### 2.3.4 [2.4]
 
-**使用数字技术协同**
+**使用数字技术协同**  [[[反馈](https://github.com/ECNU/OpenDL/issues/14)](https://github.com/ECNU/OpenDL/issues/14)]
 
 使用数字技术实现多人协同，包括对协同的促进以及对协同环境中产生信息、数据与数字内容的管理。
 
 #### 2.3.5 [2.5]
 
-**使用数字公共服务** 
+**使用数字公共服务**  [[[反馈](https://github.com/ECNU/OpenDL/issues/15)](https://github.com/ECNU/OpenDL/issues/15)]
 
 定位和使用政府及其他组织提供的数字化公共服务，了解在此过程中保护自身数字权益的方法。
 
 #### 2.3.6 [2.6]
 
-**网络礼仪**
+**网络礼仪**  [[[反馈](https://github.com/ECNU/OpenDL/issues/16)](https://github.com/ECNU/OpenDL/issues/16)]
 
 了解数字环境中使用数字技术及与人互动的行为规范和具体做法；了解并尊重数字环境中的文化与代际多样性，制定与特定受众相匹配的沟通策略及规范。
 
@@ -134,19 +134,19 @@
 
 #### 2.4.1 [3.1]
 
-**创作数字内容**
+**创作数字内容**  [[[反馈](https://github.com/ECNU/OpenDL/issues/17)](https://github.com/ECNU/OpenDL/issues/17)]
 
 创作和编辑不同格式与媒体形式的数字内容，使用数字工具表达自己的想法。
 
 #### 2.4.2 [3.2]
 
-**数字内容再创作**
+**数字内容再创作 ** [[[反馈](https://github.com/ECNU/OpenDL/issues/18)](https://github.com/ECNU/OpenDL/issues/18)]
 
 修改、精炼、整合、改进已有的信息与数字内容，以创建相关的新内容、新知识。
 
 #### 2.4.3 [3.3]
 
-**版权与许可**
+**版权与许可 ** [[[反馈](https://github.com/ECNU/OpenDL/issues/19)](https://github.com/ECNU/OpenDL/issues/19)]
 
 理解版权及许可应用于数据、信息与数字内容的原理和实践，保证数字内容的创建与传播合规合法。
 
@@ -154,19 +154,19 @@
 
 #### 2.5.1 [4.1]
 
-**规划与设计数字工具**
+**规划与设计数字工具**  [[[反馈](https://github.com/ECNU/OpenDL/issues/20)](https://github.com/ECNU/OpenDL/issues/20)]
 
 理解现实世界与数字世界的需求，设计可实现的、有助于提升数字环境运作效率的软件工具。
 
 #### 2.5.2 [4.2]
 
-**创建数字工具**
+**创建数字工具**  [[[反馈](https://github.com/ECNU/OpenDL/issues/21)](https://github.com/ECNU/OpenDL/issues/21)]
 
 规划和创建计算机系统可理解的指令，实现解决问题或完成任务的软件工具。
 
 #### 2.5.3 [4.3]
 
-**管理数字工具**
+**管理数字工具**  [[[反馈](https://github.com/ECNU/OpenDL/issues/22)](https://github.com/ECNU/OpenDL/issues/22)]
 
 对数字工具的使用者提供持续运营、服务、技术支持和系统维护。
 
@@ -174,25 +174,25 @@
 
 #### 2.6.1 [5.1]
 
-**对数字设备的保护**
+**对数字设备的保护**  [[[反馈](https://github.com/ECNU/OpenDL/issues/23)](https://github.com/ECNU/OpenDL/issues/23)]
 
 保护设备与数字内容，理解数字环境中的风险与威胁；了解安全与安保措施，适当考虑可靠性与隐私。
 
 #### 2.6.2 [5.2]
 
-**对个人数据与隐私的保护**
+**对个人数据与隐私的保护**  [[[反馈](https://github.com/ECNU/OpenDL/issues/24)](https://github.com/ECNU/OpenDL/issues/24)]
 
 保护数字环境中的个人数据与隐私;理解使用和分享个人身份信息的安全方式，以保护自己与他人利益不受损害;能够理解数字服务的“隐私政策”，尤其是其个人数据将被如何使用。
 
 #### 2.6.3 [5.3]
 
-**对个人健康与福祉的保护**
+**对个人健康与福祉的保护**  [[[反馈](https://github.com/ECNU/OpenDL/issues/25)](https://github.com/ECNU/OpenDL/issues/25)]
 
 能够在使用数字技术时，避免其对身心健康造成威胁；能够在数字环境中保护自己与他人利益不受损害（如网络霸凌）；了解数字技术对社会福祉与社会融入的作用。
 
 #### 2.6.4 [5.4]
 
-**对环境的保护**
+**对环境的保护**  [[[反馈](https://github.com/ECNU/OpenDL/issues/26)](https://github.com/ECNU/OpenDL/issues/26)]
 
 了解数字技术及其使用对环境的影响。
 
@@ -200,37 +200,37 @@
 
 #### 2.7.1 [6.1]
 
-**解决技术问题**
+**解决技术问题**  [[[反馈](https://github.com/ECNU/OpenDL/issues/27)](https://github.com/ECNU/OpenDL/issues/27)]
 
 确认和解决操作设备与使用数字环境过程中的技术问题（从故障检测到解决复杂问题）。
 
 #### 2.7.2 [6.2]
 
-**设计技术解决方案**
+**设计技术解决方案**  [[[反馈](https://github.com/ECNU/OpenDL/issues/28)](https://github.com/ECNU/OpenDL/issues/28)]
 
 分析问题和评估需求，评估、选择和运用数字工具形成可行的解决方案以满足需求；必要时调整和定制数字环境以满足需求。
 
 #### 2.7.3 [6.3]
 
-**创造性地使用数字技术**
+**创造性地使用数字技术**  [[[反馈](https://github.com/ECNU/OpenDL/issues/29)](https://github.com/ECNU/OpenDL/issues/29)]
 
 使用数字工具与技术创造知识、创新流程与产品。
 
 #### 2.7.4 [6.4]
 
-**数字素养提升**
+**数字素养提升**  [[[反馈](https://github.com/ECNU/OpenDL/issues/30)](https://github.com/ECNU/OpenDL/issues/30)]
 
 理解自己需要在哪些方面提升数字素养；能够支持他人提升数字素养；紧跟数字化发展潮流寻求自我发展的机会。
 
 #### 2.7.5 [6.5]
 
-**计算思维**
+**计算思维 ** [[[反馈](https://github.com/ECNU/OpenDL/issues/31)](https://github.com/ECNU/OpenDL/issues/31)]
 
 将可计算的问题转化为一系列有逻辑顺序的步骤，为人机系统提供解决方案。
 
 #### 2.7.6 [6.6]
 
-**数据思维**
+**数据思维**  [[[反馈](https://github.com/ECNU/OpenDL/issues/32)](https://github.com/ECNU/OpenDL/issues/32)]
 
 掌握通过数据分析得到结论的原理、方法、工具及其局限性；能够有意识地设计数据的采集、清洗、统计、分析方案来验证自己的猜想与理论。
 
@@ -240,15 +240,15 @@
 
 #### 2.8.1 [7.1]
 
-**使用特定专业领域数字技术与工具**
+**使用特定专业领域数字技术与工具**  [[[反馈](https://github.com/ECNU/OpenDL/issues/33)](https://github.com/ECNU/OpenDL/issues/33)]
 
 #### 2.8.2 [7.2]
 
-**解释和运用特定专业领域数据、信息与数字内容**
+**解释和运用特定专业领域数据、信息与数字内容** [[[反馈](https://github.com/ECNU/OpenDL/issues/34)](https://github.com/ECNU/OpenDL/issues/34)]
 
 ## 3 成熟度
 
-对特定领域（资源、能力、工具等）的掌握，分为以下成熟度等级：
+对特定领域（资源、能力、工具等）的掌握，分为以下成熟度等级： [[[反馈](https://github.com/ECNU/OpenDL/issues/35)](https://github.com/ECNU/OpenDL/issues/35)]
 
 1. 无：无认知，不了解，不使用；
 2. 了解：有了解，但无实践经验，或不能正确运用；
